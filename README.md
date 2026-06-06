@@ -12,7 +12,36 @@ Claude (like any of us) is most dangerous when it's confidently wrong. This skil
 
 ## Install
 
-The whole skill is a single file: `skills/sure/SKILL.md`. Drop it into a folder Claude Code reads.
+Run one command:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/endlessblink/claude-sure-skill/main/install.sh | bash
+```
+
+That installs `/sure` for both:
+
+- Claude Code: `~/.claude/skills/sure/SKILL.md`
+- Codex: `~/.codex/skills/sure/SKILL.md`
+
+Restart or reload Claude Code/Codex, then run `/sure`.
+
+### Options
+
+```bash
+# Claude Code only
+curl -fsSL https://raw.githubusercontent.com/endlessblink/claude-sure-skill/main/install.sh | bash -s -- --claude-only
+
+# Codex only
+curl -fsSL https://raw.githubusercontent.com/endlessblink/claude-sure-skill/main/install.sh | bash -s -- --codex-only
+
+# Project-local install for the current repo
+curl -fsSL https://raw.githubusercontent.com/endlessblink/claude-sure-skill/main/install.sh | bash -s -- --project
+
+# Replace an existing install
+curl -fsSL https://raw.githubusercontent.com/endlessblink/claude-sure-skill/main/install.sh | bash -s -- --force
+```
+
+The whole skill is still a single file: `skills/sure/SKILL.md`. If you prefer manual setup, drop it into a folder your agent reads.
 
 ### Personal (works in all your projects)
 
