@@ -1,5 +1,7 @@
 # claude-sure-skill
 
+![sure? — the gate before the fix](assets/cover.png)
+
 A confidence gate for [Claude Code](https://claude.com/claude-code) — forces a root-cause + confidence check before it writes any code.
 
 Invoke it with `/sure` whenever you want Claude to **stop and prove it understands the problem** before implementing a fix. It answers 5 points — root cause, an honest confidence rating, what it still needs to verify, the proposed fix, and possible side effects — and won't start coding until each is addressed.
